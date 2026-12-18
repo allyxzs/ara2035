@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Tomato rows A",
+      "demand": 8.5,
+      "capacity": 10.0,
+      "urgency": 4
+    },
+    {
+      "name": "Lettuce rafts",
+      "demand": 6.0,
+      "capacity": 9.0,
+      "urgency": 3
+    },
+    {
+      "name": "Pepper bay",
+      "demand": 9.4,
+      "capacity": 10.0,
+      "urgency": 5
+    },
+    {
+      "name": "Herb wall",
+      "demand": 3.2,
+      "capacity": 6.0,
+      "urgency": 2
+    },
+    {
+      "name": "Seedling bench",
+      "demand": 4.8,
+      "capacity": 5.0,
+      "urgency": 5
+    },
+    {
+      "name": "Irrigation loop",
+      "demand": 11.0,
+      "capacity": 14.0,
+      "urgency": 4
+    }
+  ]
+}
